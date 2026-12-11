@@ -1,0 +1,6 @@
+.venv
+.env
+multazam.docx
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
